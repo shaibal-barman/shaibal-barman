@@ -24,3 +24,11 @@ The idea came from a problem I have faced myself: finding a company is one thing
 - [Explore the concept](https://github.com/shaibal-barman/the-lead-diary)
 - [MVP scope](https://github.com/shaibal-barman/the-lead-diary/blob/main/docs/mvp.md)
 - [Product roadmap](https://github.com/shaibal-barman/the-lead-diary/blob/main/docs/roadmap.md)
+
+### [Product Requirements to Release](https://github.com/shaibal-barman/product-requirements-and-release)
+
+This repository shows how I clarify customer and operational problems, define expected behaviour and edge cases, set priority, support UAT and retesting, and check the outcome after release.
+
+- [Requirement review example](https://github.com/shaibal-barman/product-requirements-and-release/blob/main/examples/requirement-brief.md)
+- [Prioritization example](https://github.com/shaibal-barman/product-requirements-and-release/blob/main/examples/prioritization-example.md)
+- [UAT and release review](https://github.com/shaibal-barman/product-requirements-and-release/blob/main/examples/uat-and-release-review.md)
