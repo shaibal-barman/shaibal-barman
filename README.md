@@ -1,12 +1,12 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-terminal-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-terminal-light.svg">
-    <img src="./assets/profile-terminal-light.svg" alt="Customer Success, Enterprise Operations, and Product Improvement — customers experience the whole service, not the org chart." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-index-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-index-light.svg">
+    <img src="./assets/work-index-light.svg" alt="Customer Success and Product Operations — selected case studies, requirements, prototypes and UAT" width="100%">
   </picture>
 </p>
 
-I compare what customers experience with what happens behind the scenes to understand whether a problem starts with the product, an internal process, or service delivery.
+My experience is on the customer and operations side of B2B software, including product requirements, feature improvements, UAT, and customer lifecycle work.
 
 ## Selected Work
 
