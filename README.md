@@ -1,10 +1,4 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-index-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/work-index-light.svg">
-    <img src="./assets/work-index-light.svg" alt="Shift History and Priority Notes sample interface" width="100%">
-  </picture>
-</p>
+![Shift History and Priority Notes — sample handover interface](https://raw.githubusercontent.com/shaibal-barman/shaibal-barman/main/assets/work-index-light.svg)
 
 ## Selected Work
 
