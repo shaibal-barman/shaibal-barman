@@ -1,8 +1,12 @@
-![Selected work overview: feature delivery, product requirements and UAT, service improvement, and customer lifecycle](https://raw.githubusercontent.com/shaibal-barman/shaibal-barman/main/assets/portfolio-overview.png)
+<p align="center">
+  <img src="./assets/profile-header.svg" alt="Minimal terminal-style profile header" width="100%">
+</p>
+
+My work has focused on understanding customer and operational problems, turning them into clear requirements, and working with product and engineering teams on practical improvements.
 
 ## Selected Work
 
-### 01 · [Shift History &amp; Priority Notes](https://github.com/shaibal-barman/shift-history-priority-notes)
+### 01 · [Shift History & Priority Notes](https://github.com/shaibal-barman/shift-history-priority-notes)
 
 **Feature case study · GuardVision**
 
