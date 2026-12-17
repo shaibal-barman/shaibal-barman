@@ -1,37 +1,49 @@
-I work at the intersection of customer operations and product improvement—turning recurring customer problems into clear requirements, working with Product, Engineering, and QA on practical changes, and following through on UAT and rollout.
+<p align="center">
+  <img src="./assets/profile-workbench.svg" alt="A working view: customer signal, operating context, and the right response" width="100%">
+</p>
 
 ## Selected Work
 
-### 1. [Shift History & Priority Notes](https://github.com/shaibal-barman/shift-history-priority-notes)
-**0-to-1 Feature Delivery · GuardVision**
+<details open>
+  <summary><strong>01 · Shift History &amp; Priority Notes</strong> — Feature case study</summary>
 
-Identified a shift-handover visibility gap in an existing multi-industry platform. Defined feature requirements and scope, designed the information structure, created the initial prototype, set the UAT focus, and followed delivery through launch with developers.
+An operational handover gap, the feature I defined, and how I worked with developers through UAT and launch. Developers implemented the production feature.
 
-- [Case study](https://github.com/shaibal-barman/shift-history-priority-notes)
-- [Prototype source](https://github.com/shaibal-barman/shift-history-priority-notes/blob/main/prototype/index.html)
+**My contribution:** Problem definition, requirements and scope, information structure, initial prototype, UAT focus, and launch follow-through.
 
-### 2. [Product Requirements to Release](https://github.com/shaibal-barman/product-requirements-and-release)
+[Case study](https://github.com/shaibal-barman/shift-history-priority-notes) · [Interactive prototype](https://github.com/shaibal-barman/shift-history-priority-notes/blob/main/prototype/index.html)
+</details>
 
-Examples of clarifying customer and operational reports, defining expected behaviour and edge cases, prioritizing issues, supporting UAT and retesting, and evaluating release outcomes.
+<details>
+  <summary><strong>02 · Product Requirements to Release</strong> — Requirements, prioritisation, and UAT</summary>
 
-- [Requirement review](https://github.com/shaibal-barman/product-requirements-and-release/blob/main/examples/requirement-brief.md)
-- [UAT and release review](https://github.com/shaibal-barman/product-requirements-and-release/blob/main/examples/uat-and-release-review.md)
+Examples of separating expected behaviour from observed results, documenting edge cases, prioritising issues, and checking fixes against the original customer scenario.
 
-### 3. [Customer Feedback to Product Improvement](https://github.com/shaibal-barman/customer-feedback-to-product-improvement)
+[Repository](https://github.com/shaibal-barman/product-requirements-and-release) · [Requirement brief](https://github.com/shaibal-barman/product-requirements-and-release/blob/main/examples/requirement-brief.md) · [UAT and release review](https://github.com/shaibal-barman/product-requirements-and-release/blob/main/examples/uat-and-release-review.md)
+</details>
 
-How I brought recurring customer context to Product, Engineering, QA, and Operations, supported cross-functional improvements, and validated changes against real operating scenarios.
+<details>
+  <summary><strong>03 · Customer Feedback to Product Improvement</strong> — Customer problems and cross-functional work</summary>
 
-- [AI surveillance service-delivery example](https://github.com/shaibal-barman/customer-feedback-to-product-improvement/blob/main/examples/ai-surveillance-service-delivery-improvement.md)
+How I distinguished product issues from service, process, setup, and communication issues—and worked with Product, Engineering, QA, and Operations on the appropriate response.
 
-### 4. [Customer Lifecycle Management Framework](https://github.com/shaibal-barman/customer-lifecycle-management)
+[Repository](https://github.com/shaibal-barman/customer-feedback-to-product-improvement) · [AI service-delivery example](https://github.com/shaibal-barman/customer-feedback-to-product-improvement/blob/main/examples/ai-surveillance-service-delivery-improvement.md)
+</details>
 
-A practical framework for evidence-based customer context, account health, early-risk response, enablement, Voice of Customer, and value reviews.
+<details>
+  <summary><strong>04 · Customer Lifecycle Management Framework</strong> — Account health, risk, and value</summary>
 
-- [Early-risk review example](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/early-risk-review-example.md)
-- [Customer feedback-to-action example](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/customer-feedback-to-action-example.md)
+A practical framework for keeping customer context, account health, early risks, enablement, feedback, and value reviews visible as a portfolio grows.
+
+[Repository](https://github.com/shaibal-barman/customer-lifecycle-management) · [Early-risk review](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/early-risk-review-example.md) · [Feedback-to-action example](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/customer-feedback-to-action-example.md)
+</details>
 
 ## Product Concept
 
-### [The Lead Diary](https://github.com/shaibal-barman/the-lead-diary)
+<details>
+  <summary><strong>The Lead Diary</strong> — Independent product concept</summary>
 
-A product concept exploring how business development teams can organize company, industry, and decision-maker research before outreach.
+A concept for helping business development teams organise company, industry, and decision-maker research before outreach.
+
+[Explore the concept](https://github.com/shaibal-barman/the-lead-diary)
+</details>
