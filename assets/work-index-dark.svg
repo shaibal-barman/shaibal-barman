@@ -1,33 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Shift handover feature case notes</title>
-  <desc id="desc">A terminal-style case note showing the handover visibility gap, feature scope, contribution, and production implementation.</desc>
+  <title id="title">Shift History feature map</title>
+  <desc id="desc">The feature's information structure: previous-shift history, customer and site context, work status, and handover notes.</desc>
   <rect width="1200" height="300" rx="13" fill="#0d1117"/>
   <rect x="1.5" y="1.5" width="1197" height="297" rx="11.5" fill="#111722" stroke="#303744" stroke-width="1.5"/>
   <rect x="2" y="2" width="1196" height="50" rx="10" fill="#171e29"/>
   <path d="M2 51H1198" stroke="#303744"/>
   <circle cx="29" cy="26" r="5" fill="#f78166"/>
   <circle cx="49" cy="26" r="5" fill="#e3b341"/>
-  <circle cx="69" cy="26" r="5" fill="#7ee787"/>
+  <circle cx="69" cy="26" r="5" fill="#3fb950"/>
   <path d="M92 14V38" stroke="#303744"/>
-  <text x="114" y="32" fill="#c9d1d9" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">case-notes / shift-handover.md</text>
-  <text x="1155" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" letter-spacing=".7">GUARDVISION</text>
-  <text x="48" y="88" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">$ cat shift-handover.md</text>
+  <text x="114" y="32" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">SHIFT HISTORY / FEATURE MAP</text>
+  <text x="1155" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" letter-spacing=".7">HANDOVER</text>
+  <text x="48" y="88" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">INFORMATION STRUCTURE</text>
   <path d="M48 102H1152" stroke="#252f3b"/>
   <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
     <text x="50" y="137" fill="#8b949e" font-size="13">01</text>
-    <text x="94" y="137" fill="#79c0ff" font-size="13" font-weight="700">GAP</text>
-    <text x="190" y="137" fill="#e6edf3" font-size="16">Operators lacked a clear view of prior-shift activity and open work.</text>
+    <text x="94" y="137" fill="#79c0ff" font-size="13" font-weight="700">HISTORY</text>
+    <text x="240" y="137" fill="#e6edf3" font-size="16">Previous-shift activity by hour · recent history</text>
     <path d="M94 151H1152" stroke="#252f3b"/>
     <text x="50" y="180" fill="#8b949e" font-size="13">02</text>
-    <text x="94" y="180" fill="#79c0ff" font-size="13" font-weight="700">SCOPE</text>
-    <text x="190" y="180" fill="#e6edf3" font-size="16">Hourly history · recent activity · site/device context · shared notes</text>
+    <text x="94" y="180" fill="#79c0ff" font-size="13" font-weight="700">CONTEXT</text>
+    <text x="240" y="180" fill="#e6edf3" font-size="16">Customer · site · device · event details</text>
     <path d="M94 194H1152" stroke="#252f3b"/>
     <text x="50" y="223" fill="#8b949e" font-size="13">03</text>
-    <text x="94" y="223" fill="#7ee787" font-size="13" font-weight="700">MY WORK</text>
-    <text x="190" y="223" fill="#e6edf3" font-size="16">Requirements · information structure · initial prototype · UAT focus</text>
+    <text x="94" y="223" fill="#7ee787" font-size="13" font-weight="700">STATUS</text>
+    <text x="240" y="223" fill="#e6edf3" font-size="16">Handled · unresolved · attention required</text>
     <path d="M94 237H1152" stroke="#252f3b"/>
     <text x="50" y="266" fill="#8b949e" font-size="13">04</text>
-    <text x="94" y="266" fill="#e3b341" font-size="13" font-weight="700">BUILD</text>
-    <text x="190" y="266" fill="#c9d1d9" font-size="16">Production feature implemented by the development team</text>
+    <text x="94" y="266" fill="#e3b341" font-size="13" font-weight="700">HANDOVER</text>
+    <text x="240" y="266" fill="#e6edf3" font-size="16">Shared notes · team dependencies · time-limited priority notes</text>
   </g>
 </svg>
