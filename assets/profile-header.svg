@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
-  <title id="title">Shaibal Barman GitHub profile</title>
-  <desc id="desc">A restrained dark terminal-style profile header.</desc>
+  <title id="title">Shaibal Barman profile header</title>
+  <desc id="desc">A minimal dark terminal-inspired document header with restrained syntax colours and line numbering.</desc>
   <rect width="1200" height="260" fill="#0d1117"/>
   <rect x="1" y="1" width="1198" height="258" rx="10" fill="none" stroke="#30363d"/>
   <path d="M1 43H1199" stroke="#30363d"/>
@@ -16,11 +16,11 @@
     <text x="38" y="161" fill="#484f58">03</text>
     <text x="38" y="196" fill="#484f58">04</text>
     <text x="82" y="91" fill="#7ee787">#</text>
-    <text x="103" y="91" fill="#c9d1d9">Selected work</text>
-    <path d="M82 112H425" stroke="#30363d" stroke-width="2"/>
-    <path d="M82 147H690" stroke="#30363d" stroke-width="2"/>
-    <path d="M82 182H545" stroke="#30363d" stroke-width="2"/>
-    <path d="M82 217H790" stroke="#30363d" stroke-width="2"/>
-    <rect x="803" y="210" width="8" height="13" fill="#58a6ff" opacity=".9"/>
+    <path d="M103 86H385" stroke="#30363d" stroke-width="2"/>
+    <path d="M82 112H625" stroke="#30363d" stroke-width="2"/>
+    <path d="M82 147H492" stroke="#30363d" stroke-width="2"/>
+    <path d="M82 182H755" stroke="#30363d" stroke-width="2"/>
+    <path d="M82 217H548" stroke="#30363d" stroke-width="2"/>
+    <rect x="766" y="210" width="8" height="13" fill="#58a6ff" opacity=".9"/>
   </g>
 </svg>
