@@ -12,7 +12,7 @@
 
 **Feature case study · GuardVision**
 
-At GuardVision, Monitoring Operators could not easily review previous-shift activity alongside unresolved work and items needing attention. I defined the feature requirements and information structure, created the initial prototype, set the UAT focus, and worked with developers through launch. Developers implemented the production feature.
+Shift logs and handover records existed, but Monitoring Operators lacked a clear priority-wise view of previous-shift activity and recent history. I defined the feature requirements and information structure, created and demonstrated the initial prototype, set the UAT focus, and worked with developers through UAT and launch. Developers implemented the production feature.
 
 [Case study](https://github.com/shaibal-barman/shift-history-priority-notes) · [Interactive prototype](https://github.com/shaibal-barman/shift-history-priority-notes/blob/main/prototype/index.html)
 
@@ -28,7 +28,7 @@ Examples of how I clarified expected system behaviour, documented edge cases, he
 
 **Customer issues · Service improvement · Cross-functional work**
 
-Recurring customer issues were not always product defects. I identified whether the problem came from product behaviour, setup, service, process, or communication, then worked with the responsible teams on the response.
+Recurring customer issues were not always product defects. I identified whether the problem came from product behaviour, setup, service, process, or communication, then worked with Product, Engineering, QA, and Operations on the appropriate response. One documented AI service-delivery case tracks an internal overall service/product-delivery KPI rising from roughly 40% to 90% over about six months—not a standalone detection-accuracy score.
 
 [Repository](https://github.com/shaibal-barman/customer-feedback-to-product-improvement) · [AI service-delivery example](https://github.com/shaibal-barman/customer-feedback-to-product-improvement/blob/main/examples/ai-surveillance-service-delivery-improvement.md)
 
@@ -36,6 +36,6 @@ Recurring customer issues were not always product defects. I identified whether 
 
 **Account health · Early risk · Customer value**
 
-A practical framework I put together to review account context and health, spot early risks, assign follow-up actions, and check whether customers are receiving value.
+A framework I put together for evidence-based account health reviews, early-risk response, customer enablement, feedback follow-through, and value reviews.
 
 [Repository](https://github.com/shaibal-barman/customer-lifecycle-management) · [Early-risk review](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/early-risk-review-example.md) · [Feedback-to-action example](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/customer-feedback-to-action-example.md)
