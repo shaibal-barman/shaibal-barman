@@ -7,7 +7,7 @@
 <details open>
   <summary><strong>01 · Shift History &amp; Priority Notes</strong> — Feature case study</summary>
 
-An operational handover gap, the feature I defined, and how I worked with developers through UAT and launch. Developers implemented the production feature.
+An operational handover problem became a new feature. I defined its requirements and scope, designed the information structure, created the initial prototype, and worked with developers through UAT and launch. Developers implemented the production feature.
 
 **My contribution:** Problem definition, requirements and scope, information structure, initial prototype, UAT focus, and launch follow-through.
 
