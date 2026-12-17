@@ -2,11 +2,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/work-index-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/work-index-light.svg">
-    <img src="./assets/work-index-light.svg" alt="Customer Success and Product Operations — selected case studies, requirements, prototypes and UAT" width="100%">
+    <img src="./assets/work-index-light.svg" alt="Shaibal Barman — Enterprise Customer Success and Product Operations" width="100%">
   </picture>
 </p>
 
-My experience is on the customer and operations side of B2B software, including product requirements, feature improvements, UAT, and customer lifecycle work.
+Selected work from my B2B SaaS and AI service experience: a shift-handover feature I defined and prototyped, plus examples of product requirements and UAT, service improvement, and customer lifecycle management.
 
 ## Selected Work
 
