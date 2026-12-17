@@ -2,19 +2,21 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/work-index-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/work-index-light.svg">
-    <img src="./assets/work-index-light.svg" alt="Shaibal Barman — Enterprise Customer Success and Product Operations" width="100%">
+    <img src="./assets/work-index-light.svg" alt="Selected work: four case-study and work-sample repositories" width="100%">
   </picture>
 </p>
 
-Selected work from my B2B SaaS and AI service experience: a shift-handover feature I defined and prototyped, plus examples of product requirements and UAT, service improvement, and customer lifecycle management.
-
 ## Selected Work
 
-### 01 · [Shift History & Priority Notes](https://github.com/shaibal-barman/shift-history-priority-notes)
+<details open>
+  <summary><strong>01 · Shift History &amp; Priority Notes</strong> — Feature case study</summary>
 
-I defined and prototyped a clearer shift-handover view, then worked with developers through UAT and launch.
+An operational handover gap, the feature I defined, and how I worked with developers through UAT and launch. Developers implemented the production feature.
+
+**My contribution:** Problem definition, requirements and scope, information structure, initial prototype, UAT focus, and launch follow-through.
 
 [Case study](https://github.com/shaibal-barman/shift-history-priority-notes) · [Interactive prototype](https://github.com/shaibal-barman/shift-history-priority-notes/blob/main/prototype/index.html)
+</details>
 
 <details>
   <summary><strong>02 · Product Requirements to Release</strong> — Requirements, prioritisation, and UAT</summary>
@@ -38,14 +40,4 @@ How I distinguished product issues from service, process, setup, and communicati
 A practical framework for keeping customer context, account health, early risks, enablement, feedback, and value reviews visible as a portfolio grows.
 
 [Repository](https://github.com/shaibal-barman/customer-lifecycle-management) · [Early-risk review](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/early-risk-review-example.md) · [Feedback-to-action example](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/customer-feedback-to-action-example.md)
-</details>
-
-## Product Concept
-
-<details>
-  <summary><strong>The Lead Diary</strong> — Independent product concept</summary>
-
-A concept for helping business development teams organise company, industry, and decision-maker research before outreach.
-
-[Explore the concept](https://github.com/shaibal-barman/the-lead-diary)
 </details>
