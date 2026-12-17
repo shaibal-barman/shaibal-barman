@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/customer-and-operations.svg" alt="Customers experience the whole service, not the org chart" width="100%">
+  <img src="./assets/shaibal-barman.log.svg" alt="Shaibal Barman — Customer Success, Enterprise Operations, and Product Improvement" width="100%">
 </p>
 
 I look at service problems from both sides: what the customer experienced and what happened inside the operation. That often shows whether the fix belongs in the product, process, or service.
