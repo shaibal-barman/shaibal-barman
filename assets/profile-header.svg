@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
-  <title id="title">Shaibal Barman profile header</title>
-  <desc id="desc">A minimal dark terminal-inspired document header with restrained syntax colours and line numbering.</desc>
+  <title id="title">Shaibal Barman — Customer Success and Product Improvement</title>
+  <desc id="desc">A restrained terminal-inspired profile banner showing two areas of work: enterprise customer success, and product and service improvement.</desc>
   <rect width="1200" height="260" fill="#0d1117"/>
   <rect x="1" y="1" width="1198" height="258" rx="10" fill="none" stroke="#30363d"/>
   <path d="M1 43H1199" stroke="#30363d"/>
@@ -10,17 +10,25 @@
   <path d="M88 12V32" stroke="#30363d"/>
   <text x="108" y="27" fill="#c9d1d9" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">README.md</text>
   <text x="1170" y="27" text-anchor="end" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11">shaibal-barman</text>
-  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">
-    <text x="38" y="91" fill="#484f58">01</text>
-    <text x="38" y="126" fill="#484f58">02</text>
-    <text x="38" y="161" fill="#484f58">03</text>
-    <text x="38" y="196" fill="#484f58">04</text>
-    <text x="82" y="91" fill="#7ee787">#</text>
-    <path d="M103 86H385" stroke="#30363d" stroke-width="2"/>
-    <path d="M82 112H625" stroke="#30363d" stroke-width="2"/>
-    <path d="M82 147H492" stroke="#30363d" stroke-width="2"/>
-    <path d="M82 182H755" stroke="#30363d" stroke-width="2"/>
-    <path d="M82 217H548" stroke="#30363d" stroke-width="2"/>
-    <rect x="766" y="210" width="8" height="13" fill="#58a6ff" opacity=".9"/>
+
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
+    <text x="58" y="91" fill="#484f58" font-size="12">01</text>
+    <text x="100" y="92" fill="#7ee787" font-size="13">#</text>
+    <text x="126" y="92" fill="#e6edf3" font-size="21" font-weight="600">CUSTOMER SUCCESS</text>
+    <text x="126" y="130" fill="#aeb8c4" font-size="15">Enterprise accounts · Retention · Escalations</text>
+
+    <path d="M600 73V157" stroke="#30363d"/>
+
+    <text x="635" y="91" fill="#484f58" font-size="12">02</text>
+    <text x="677" y="92" fill="#79c0ff" font-size="13">#</text>
+    <text x="703" y="92" fill="#e6edf3" font-size="21" font-weight="600">PRODUCT &amp; SERVICE IMPROVEMENT</text>
+    <text x="703" y="130" fill="#aeb8c4" font-size="15">Requirements · UAT · Release follow-through</text>
+
+    <path d="M58 178H1142" stroke="#30363d"/>
+    <text x="58" y="211" fill="#6e7681" font-size="12">CUSTOMER CONTEXT</text>
+    <path d="M224 206H280" stroke="#484f58" stroke-width="1.5"/>
+    <text x="298" y="211" fill="#6e7681" font-size="12">CLEAR REQUIREMENTS</text>
+    <path d="M500 206H556" stroke="#484f58" stroke-width="1.5"/>
+    <text x="574" y="211" fill="#6e7681" font-size="12">CROSS-FUNCTIONAL DELIVERY</text>
   </g>
 </svg>
