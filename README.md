@@ -1,18 +1,10 @@
-<p align="center">
-  <img src="./assets/profile-workbench.svg" alt="A working view: customer signal, operating context, and the right response" width="100%">
-</p>
-
 ## Selected Work
 
-<details open>
-  <summary><strong>01 · Shift History &amp; Priority Notes</strong> — Feature case study</summary>
-
-An operational handover problem became a new feature. I defined its requirements and scope, designed the information structure, created the initial prototype, and worked with developers through UAT and launch. Developers implemented the production feature.
-
-**My contribution:** Problem definition, requirements and scope, information structure, initial prototype, UAT focus, and launch follow-through.
-
-[Case study](https://github.com/shaibal-barman/shift-history-priority-notes) · [Interactive prototype](https://github.com/shaibal-barman/shift-history-priority-notes/blob/main/prototype/index.html)
-</details>
+<p align="center">
+  <a href="https://github.com/shaibal-barman/shift-history-priority-notes">
+    <img src="./assets/shift-handover-case.svg" alt="Shift handover feature case: operational gap, my contribution, and production implementation" width="100%">
+  </a>
+</p>
 
 <details>
   <summary><strong>02 · Product Requirements to Release</strong> — Requirements, prioritisation, and UAT</summary>
