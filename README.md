@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" alt="Minimal terminal-style profile header" width="100%">
+  <img src="./assets/profile-header.svg?v=2" alt="Customer Success and Product Improvement: enterprise accounts, retention, escalations, requirements, UAT and release follow-through" width="100%">
 </p>
 
 I work with customer and operations teams to understand service problems, clarify what needs to change, and work with Product, Engineering, and QA through testing and release.
