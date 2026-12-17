@@ -1,18 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Enterprise Customer Success and Product Operations</title>
-  <desc id="desc">A minimal light terminal-style panel showing the work focus and domain.</desc>
-  <rect width="1200" height="300" rx="14" fill="#f6f8fa"/>
-  <rect x="1.5" y="1.5" width="1197" height="297" rx="12.5" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title desc">
+  <title id="title">Selected work repository index</title>
+  <desc id="desc">A terminal-style directory listing of four selected case-study and work-sample repositories.</desc>
+  <rect width="1200" height="370" rx="14" fill="#f6f8fa"/>
+  <rect x="1.5" y="1.5" width="1197" height="367" rx="12.5" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
   <rect x="2" y="2" width="1196" height="58" rx="12" fill="#eef2f6"/>
   <path d="M2 59H1198" stroke="#d0d7de"/>
   <circle cx="31" cy="30" r="5" fill="#cf222e"/>
   <circle cx="51" cy="30" r="5" fill="#bf8700"/>
   <circle cx="71" cy="30" r="5" fill="#1a7f37"/>
   <path d="M96 18V42" stroke="#d0d7de"/>
-  <text x="119" y="36" fill="#57606a" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16">README.md</text>
-  <text x="54" y="137" fill="#656d76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16">01</text>
-  <text x="112" y="137" fill="#0969da" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="29" font-weight="600">Enterprise Customer Success &amp; Product Operations</text>
-  <text x="54" y="198" fill="#656d76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16">02</text>
-  <text x="112" y="198" fill="#1a7f37" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="20">B2B SaaS  ·  AI</text>
-  <rect x="112" y="225" width="9" height="23" rx="1" fill="#0969da" opacity=".8"/>
+  <text x="119" y="36" fill="#57606a" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16">~/selected-work</text>
+  <text x="1168" y="36" text-anchor="end" fill="#656d76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12">4 REPOSITORIES</text>
+  <text x="54" y="111" fill="#656d76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">$ ls -1</text>
+  <path d="M54 128H1146" stroke="#d0d7de"/>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
+    <text x="58" y="171" fill="#656d76" font-size="14">01</text>
+    <text x="112" y="171" fill="#0969da" font-size="18">shift-history-priority-notes/</text>
+    <text x="1146" y="171" text-anchor="end" fill="#656d76" font-size="14">feature case study</text>
+    <path d="M112 187H1146" stroke="#eaeef2"/>
+    <text x="58" y="226" fill="#656d76" font-size="14">02</text>
+    <text x="112" y="226" fill="#0969da" font-size="18">product-requirements-and-release/</text>
+    <text x="1146" y="226" text-anchor="end" fill="#656d76" font-size="14">requirements · UAT · release</text>
+    <path d="M112 242H1146" stroke="#eaeef2"/>
+    <text x="58" y="281" fill="#656d76" font-size="14">03</text>
+    <text x="112" y="281" fill="#0969da" font-size="18">customer-feedback-to-product-improvement/</text>
+    <text x="1146" y="281" text-anchor="end" fill="#656d76" font-size="14">service improvement</text>
+    <path d="M112 297H1146" stroke="#eaeef2"/>
+    <text x="58" y="336" fill="#656d76" font-size="14">04</text>
+    <text x="112" y="336" fill="#0969da" font-size="18">customer-lifecycle-management/</text>
+    <text x="1146" y="336" text-anchor="end" fill="#656d76" font-size="14">account health · risk · value</text>
+  </g>
 </svg>
