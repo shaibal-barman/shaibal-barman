@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Shift handover feature case notes</title>
-  <desc id="desc">A terminal-style case note showing the handover visibility gap, feature scope, contribution, and production implementation.</desc>
+  <title id="title">Shift History feature map</title>
+  <desc id="desc">The feature's information structure: previous-shift history, customer and site context, work status, and handover notes.</desc>
   <rect width="1200" height="300" rx="13" fill="#f6f8fa"/>
   <rect x="1.5" y="1.5" width="1197" height="297" rx="11.5" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
   <rect x="2" y="2" width="1196" height="50" rx="10" fill="#eef2f6"/>
@@ -9,25 +9,25 @@
   <circle cx="49" cy="26" r="5" fill="#9a6700"/>
   <circle cx="69" cy="26" r="5" fill="#1a7f37"/>
   <path d="M92 14V38" stroke="#d0d7de"/>
-  <text x="114" y="32" fill="#57606a" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">case-notes / shift-handover.md</text>
-  <text x="1155" y="32" text-anchor="end" fill="#656d76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" letter-spacing=".7">GUARDVISION</text>
-  <text x="48" y="88" fill="#656d76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">$ cat shift-handover.md</text>
+  <text x="114" y="32" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">SHIFT HISTORY / FEATURE MAP</text>
+  <text x="1155" y="32" text-anchor="end" fill="#656d76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" letter-spacing=".7">HANDOVER</text>
+  <text x="48" y="88" fill="#656d76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">INFORMATION STRUCTURE</text>
   <path d="M48 102H1152" stroke="#eaeef2"/>
   <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
     <text x="50" y="137" fill="#656d76" font-size="13">01</text>
-    <text x="94" y="137" fill="#0969da" font-size="13" font-weight="700">GAP</text>
-    <text x="190" y="137" fill="#1f2328" font-size="16">Operators lacked a clear view of prior-shift activity and open work.</text>
+    <text x="94" y="137" fill="#0969da" font-size="13" font-weight="700">HISTORY</text>
+    <text x="240" y="137" fill="#1f2328" font-size="16">Previous-shift activity by hour · recent history</text>
     <path d="M94 151H1152" stroke="#eaeef2"/>
     <text x="50" y="180" fill="#656d76" font-size="13">02</text>
-    <text x="94" y="180" fill="#0969da" font-size="13" font-weight="700">SCOPE</text>
-    <text x="190" y="180" fill="#1f2328" font-size="16">Hourly history · recent activity · site/device context · shared notes</text>
+    <text x="94" y="180" fill="#0969da" font-size="13" font-weight="700">CONTEXT</text>
+    <text x="240" y="180" fill="#1f2328" font-size="16">Customer · site · device · event details</text>
     <path d="M94 194H1152" stroke="#eaeef2"/>
     <text x="50" y="223" fill="#656d76" font-size="13">03</text>
-    <text x="94" y="223" fill="#1a7f37" font-size="13" font-weight="700">MY WORK</text>
-    <text x="190" y="223" fill="#1f2328" font-size="16">Requirements · information structure · initial prototype · UAT focus</text>
+    <text x="94" y="223" fill="#1a7f37" font-size="13" font-weight="700">STATUS</text>
+    <text x="240" y="223" fill="#1f2328" font-size="16">Handled · unresolved · attention required</text>
     <path d="M94 237H1152" stroke="#eaeef2"/>
     <text x="50" y="266" fill="#656d76" font-size="13">04</text>
-    <text x="94" y="266" fill="#9a6700" font-size="13" font-weight="700">BUILD</text>
-    <text x="190" y="266" fill="#57606a" font-size="16">Production feature implemented by the development team</text>
+    <text x="94" y="266" fill="#9a6700" font-size="13" font-weight="700">HANDOVER</text>
+    <text x="240" y="266" fill="#1f2328" font-size="16">Shared notes · team dependencies · time-limited priority notes</text>
   </g>
 </svg>
