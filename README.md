@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/shaibal-barman.log.svg" alt="Shaibal Barman — Customer Success, Enterprise Operations, and Product Improvement" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-terminal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-terminal-light.svg">
+    <img src="./assets/profile-terminal-light.svg" alt="Customer Success, Enterprise Operations, and Product Improvement — customers experience the whole service, not the org chart." width="100%">
+  </picture>
 </p>
 
 I look at service problems from both sides: what the customer experienced and what happened inside the operation. That often shows whether the fix belongs in the product, process, or service.
@@ -8,7 +12,7 @@ I look at service problems from both sides: what the customer experienced and wh
 
 ### 01 · [Shift History & Priority Notes](https://github.com/shaibal-barman/shift-history-priority-notes)
 
-A shift-handover visibility problem, the feature I defined and prototyped, and my work with developers through UAT and launch.
+I defined and prototyped a clearer shift-handover view, then worked with developers through UAT and launch.
 
 [Case study](https://github.com/shaibal-barman/shift-history-priority-notes) · [Interactive prototype](https://github.com/shaibal-barman/shift-history-priority-notes/blob/main/prototype/index.html)
 
