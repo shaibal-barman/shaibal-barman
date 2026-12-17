@@ -1,10 +1,16 @@
+<p align="center">
+  <img src="./assets/customer-and-operations.svg" alt="Customers experience the whole service, not the org chart" width="100%">
+</p>
+
+I look at service problems from both sides: what the customer experienced and what happened inside the operation. That often shows whether the fix belongs in the product, process, or service.
+
 ## Selected Work
 
-<p align="center">
-  <a href="https://github.com/shaibal-barman/shift-history-priority-notes">
-    <img src="./assets/shift-handover-case.svg" alt="Shift handover feature case: operational gap, my contribution, and production implementation" width="100%">
-  </a>
-</p>
+### 01 · [Shift History & Priority Notes](https://github.com/shaibal-barman/shift-history-priority-notes)
+
+A shift-handover visibility problem, the feature I defined and prototyped, and my work with developers through UAT and launch.
+
+[Case study](https://github.com/shaibal-barman/shift-history-priority-notes) · [Interactive prototype](https://github.com/shaibal-barman/shift-history-priority-notes/blob/main/prototype/index.html)
 
 <details>
   <summary><strong>02 · Product Requirements to Release</strong> — Requirements, prioritisation, and UAT</summary>
