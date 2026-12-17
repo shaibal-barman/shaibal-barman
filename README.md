@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-I look at service problems from both sides: what the customer experienced and what happened inside the operation. That often shows whether the fix belongs in the product, process, or service.
+I compare what customers experience with what happens behind the scenes to understand whether a problem starts with the product, an internal process, or service delivery.
 
 ## Selected Work
 
