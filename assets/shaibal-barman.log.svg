@@ -1,33 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="480" viewBox="0 0 1440 480" role="img" aria-labelledby="title desc">
   <title id="title">Shaibal Barman profile log</title>
-  <desc id="desc">A compact terminal-style profile panel showing Shaibal Barman's focus on customer success, enterprise operations, and product improvement, with the principle that customers experience the whole service, not the organisation chart.</desc>
+  <desc id="desc">A terminal-style profile panel showing Shaibal Barman's focus and professional point of view.</desc>
   <defs>
     <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#111722"/>
       <stop offset="1" stop-color="#171b2a"/>
     </linearGradient>
   </defs>
-  <rect width="1440" height="520" rx="18" fill="#0d1117"/>
-  <rect x="2" y="2" width="1436" height="516" rx="16" fill="url(#panel)" stroke="#303744" stroke-width="2"/>
+  <rect width="1440" height="480" rx="18" fill="#0d1117"/>
+  <rect x="2" y="2" width="1436" height="476" rx="16" fill="url(#panel)" stroke="#303744" stroke-width="2"/>
   <rect x="2" y="2" width="1436" height="66" rx="16" fill="#171e29"/>
   <path d="M2 67H1438" stroke="#303744"/>
   <rect x="30" y="23" width="19" height="22" rx="3" fill="none" stroke="#8592a3" stroke-width="1.5"/>
   <path d="M35 30H44M35 35H44M35 40H41" stroke="#8592a3" stroke-width="1.4" stroke-linecap="round"/>
   <text x="66" y="43" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="19" font-weight="600">shaibal-barman.log</text>
-  <text x="1402" y="42" text-anchor="end" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" letter-spacing="1.6">CUSTOMER · OPERATIONS · PRODUCT</text>
-  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="22">
+  <text x="1402" y="42" text-anchor="end" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" letter-spacing="1.6">PROFILE / 01</text>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="21">
     <text x="52" y="142" fill="#6e7681">01</text>
     <text x="112" y="142" fill="#d2a8ff">PROFILE</text>
     <text x="300" y="142" fill="#e6edf3">Shaibal Barman</text>
-    <text x="52" y="224" fill="#6e7681">02</text>
-    <text x="112" y="224" fill="#79c0ff">FOCUS</text>
-    <text x="300" y="224" fill="#e6edf3" font-size="20">Customer Success · Enterprise Operations · Product Improvement</text>
-    <text x="52" y="306" fill="#6e7681">03</text>
-    <text x="112" y="306" fill="#7ee787">POINT_OF_VIEW</text>
-    <text x="300" y="306" fill="#e6edf3" font-size="20">Customers experience the whole service — not the org chart.</text>
+    <text x="52" y="207" fill="#6e7681">02</text>
+    <text x="112" y="207" fill="#79c0ff">FOCUS</text>
+    <text x="300" y="207" fill="#e6edf3" font-size="19">Customer Success · Enterprise Operations · Product Improvement</text>
+    <text x="52" y="272" fill="#6e7681">03</text>
+    <text x="112" y="272" fill="#7ee787">POINT_OF_VIEW</text>
+    <text x="300" y="272" fill="#e6edf3" font-size="19">Customers experience the whole service — not the org chart.</text>
+    <text x="52" y="337" fill="#6e7681">04</text>
+    <text x="112" y="337" fill="#ffb86c">WORKING_LENS</text>
+    <text x="300" y="337" fill="#e6edf3" font-size="19">Customer experience + operational reality</text>
   </g>
-  <path d="M112 365H1388" stroke="#303744"/>
-  <text x="112" y="414" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">A working perspective shaped by customer-facing and operational work.</text>
-  <circle cx="114" cy="466" r="5" fill="#3fb950"/>
-  <text x="132" y="472" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" letter-spacing="1">PROFILE READY</text>
+  <path d="M52 388H1388" stroke="#303744"/>
+  <circle cx="60" cy="424" r="5" fill="#3fb950"/>
+  <text x="78" y="430" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" letter-spacing="1">SELECTED WORK BELOW</text>
 </svg>
