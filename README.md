@@ -11,9 +11,7 @@
 <details open>
   <summary><strong>01 · Shift History &amp; Priority Notes</strong> — Feature case study</summary>
 
-An operational handover gap, the feature I defined, and how I worked with developers through UAT and launch. Developers implemented the production feature.
-
-**My contribution:** Problem definition, requirements and scope, information structure, initial prototype, UAT focus, and launch follow-through.
+Monitoring Operators lacked a priority-wise view of previous-shift activity. I defined the requirements and information structure, created the initial prototype, and worked with developers through UAT and launch. Developers implemented the production feature.
 
 [Case study](https://github.com/shaibal-barman/shift-history-priority-notes) · [Interactive prototype](https://github.com/shaibal-barman/shift-history-priority-notes/blob/main/prototype/index.html)
 </details>
@@ -37,7 +35,7 @@ How I distinguished product issues from service, process, setup, and communicati
 <details>
   <summary><strong>04 · Customer Lifecycle Management Framework</strong> — Account health, risk, and value</summary>
 
-A practical framework for keeping customer context, account health, early risks, enablement, feedback, and value reviews visible as a portfolio grows.
+A framework for reviewing account health, identifying early risk, agreeing on next actions, and checking customer value through the lifecycle.
 
 [Repository](https://github.com/shaibal-barman/customer-lifecycle-management) · [Early-risk review](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/early-risk-review-example.md) · [Feedback-to-action example](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/customer-feedback-to-action-example.md)
 </details>
