@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/work-index-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/work-index-light.svg">
-    <img src="./assets/work-index-light.svg" alt="Selected work: four case-study and work-sample repositories" width="100%">
+    <img src="./assets/work-index-light.svg" alt="Minimal README file header" width="100%">
   </picture>
 </p>
 
