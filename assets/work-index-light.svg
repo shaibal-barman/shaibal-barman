@@ -1,33 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Shift History feature map</title>
-  <desc id="desc">The feature's information structure: previous-shift history, customer and site context, work status, and handover notes.</desc>
-  <rect width="1200" height="300" rx="13" fill="#f6f8fa"/>
-  <rect x="1.5" y="1.5" width="1197" height="297" rx="11.5" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
-  <rect x="2" y="2" width="1196" height="50" rx="10" fill="#eef2f6"/>
-  <path d="M2 51H1198" stroke="#d0d7de"/>
-  <circle cx="29" cy="26" r="5" fill="#cf222e"/>
-  <circle cx="49" cy="26" r="5" fill="#9a6700"/>
-  <circle cx="69" cy="26" r="5" fill="#1a7f37"/>
-  <path d="M92 14V38" stroke="#d0d7de"/>
-  <text x="114" y="32" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">SHIFT HISTORY / FEATURE MAP</text>
-  <text x="1155" y="32" text-anchor="end" fill="#656d76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" letter-spacing=".7">HANDOVER</text>
-  <text x="48" y="88" fill="#656d76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">INFORMATION STRUCTURE</text>
-  <path d="M48 102H1152" stroke="#eaeef2"/>
-  <g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
-    <text x="50" y="137" fill="#656d76" font-size="13">01</text>
-    <text x="94" y="137" fill="#0969da" font-size="13" font-weight="700">HISTORY</text>
-    <text x="240" y="137" fill="#1f2328" font-size="16">Previous-shift activity by hour · recent history</text>
-    <path d="M94 151H1152" stroke="#eaeef2"/>
-    <text x="50" y="180" fill="#656d76" font-size="13">02</text>
-    <text x="94" y="180" fill="#0969da" font-size="13" font-weight="700">CONTEXT</text>
-    <text x="240" y="180" fill="#1f2328" font-size="16">Customer · site · device · event details</text>
-    <path d="M94 194H1152" stroke="#eaeef2"/>
-    <text x="50" y="223" fill="#656d76" font-size="13">03</text>
-    <text x="94" y="223" fill="#1a7f37" font-size="13" font-weight="700">STATUS</text>
-    <text x="240" y="223" fill="#1f2328" font-size="16">Handled · unresolved · attention required</text>
-    <path d="M94 237H1152" stroke="#eaeef2"/>
-    <text x="50" y="266" fill="#656d76" font-size="13">04</text>
-    <text x="94" y="266" fill="#9a6700" font-size="13" font-weight="700">HANDOVER</text>
-    <text x="240" y="266" fill="#1f2328" font-size="16">Shared notes · team dependencies · time-limited priority notes</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title desc">
+  <title id="title">Shift History and Priority Notes interface</title>
+  <desc id="desc">A sample handover interface with previous-shift activity, customer and site context, handled and unresolved statuses, priority notes, and a cross-team dependency.</desc>
+  <rect width="1200" height="370" rx="15" fill="#edf1f5"/>
+  <rect x="8" y="8" width="1184" height="354" rx="12" fill="#dfe5eb" opacity=".45"/>
+  <rect x="4" y="4" width="1192" height="354" rx="12" fill="#ffffff" stroke="#cbd5df" stroke-width="1.2"/>
+  <path d="M5 54H1195" stroke="#cbd5df"/>
+  <path d="M5 16Q5 5 16 5H1184Q1195 5 1195 16V54H5Z" fill="#f2f5f8"/>
+  <circle cx="28" cy="29" r="5" fill="#cf222e"/>
+  <circle cx="47" cy="29" r="5" fill="#bf8700"/>
+  <circle cx="66" cy="29" r="5" fill="#1a7f37"/>
+  <path d="M88 17V41" stroke="#cbd5df"/>
+  <text x="107" y="34" fill="#172433" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" text-anchor="start">SHIFT HISTORY</text>
+  <text x="267" y="33" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing=".7" text-anchor="start">PRIORITY NOTES</text>
+  <text x="1170" y="33" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing=".7" text-anchor="end">SAMPLE VIEW</text>
+
+  <rect x="22" y="70" width="746" height="270" rx="8" fill="#ffffff" stroke="#cbd5df"/>
+  <text x="42" y="95" fill="#246b9a" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing=".7" text-anchor="start">PREVIOUS SHIFT</text>
+  <text x="42" y="121" fill="#172433" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" text-anchor="start">Activity history</text>
+  <text x="42" y="141" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="start">Hourly activity with recent context for the incoming team</text>
+  <rect x="602" y="83" width="140" height="21" rx="10.5" fill="#e8f2f9"/><text x="672" y="97" fill="#246b9a" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" text-anchor="middle">RECENT HISTORY</text>
+  <rect x="38" y="155" width="714" height="27" rx="4" fill="#f2f5f8"/>
+  <text x="50" y="173" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing=".7" text-anchor="start">TIME</text>
+  <text x="112" y="173" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing=".7" text-anchor="start">CLIENT / SITE</text>
+  <text x="252" y="173" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing=".7" text-anchor="start">ACTIVITY</text>
+  <text x="511" y="173" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing=".7" text-anchor="start">OWNER</text>
+  <text x="638" y="173" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing=".7" text-anchor="start">STATUS</text>
+  <path d="M38 185H752" stroke="#e2e8ee"/>
+  <text x="50" y="207" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" text-anchor="start">15:10</text>
+  <text x="112" y="203" fill="#172433" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="600" text-anchor="start">Client 01</text>
+  <text x="112" y="217" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="400" text-anchor="start">Site 02</text>
+  <text x="252" y="207" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="500" text-anchor="start">Alert reviewed</text>
+  <text x="511" y="207" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="500" text-anchor="start">Monitoring</text>
+  <rect x="638" y="191" width="76" height="21" rx="10.5" fill="#e8f3ed"/><text x="676" y="205" fill="#286b4c" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" text-anchor="middle">HANDLED</text>
+  <path d="M38 224H752" stroke="#e2e8ee"/>
+  <text x="50" y="246" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" text-anchor="start">16:25</text>
+  <text x="112" y="242" fill="#172433" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="600" text-anchor="start">Client 02</text>
+  <text x="112" y="256" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="400" text-anchor="start">Site 04</text>
+  <text x="252" y="246" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="500" text-anchor="start">Device connection issue</text>
+  <text x="511" y="246" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="500" text-anchor="start">Network Eng.</text>
+  <rect x="631" y="230" width="90" height="21" rx="10.5" fill="#fbf3e2"/><text x="676" y="244" fill="#8b641c" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" text-anchor="middle">UNRESOLVED</text>
+  <path d="M38 263H752" stroke="#e2e8ee"/>
+  <text x="50" y="285" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" text-anchor="start">18:05</text>
+  <text x="112" y="281" fill="#172433" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="600" text-anchor="start">Client 03</text>
+  <text x="112" y="295" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="400" text-anchor="start">Site 08</text>
+  <text x="252" y="285" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="500" text-anchor="start">Site connectivity unavailable</text>
+  <text x="511" y="285" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="500" text-anchor="start">Network Eng.</text>
+  <rect x="625" y="269" width="103" height="21" rx="10.5" fill="#f9ece9"/><text x="676.5" y="283" fill="#a34b3e" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" text-anchor="middle">ATTENTION</text>
+  <path d="M38 302H752" stroke="#e2e8ee"/>
+  <text x="50" y="324" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" text-anchor="start">20:15</text>
+  <text x="112" y="320" fill="#172433" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="600" text-anchor="start">Client 05</text>
+  <text x="112" y="334" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="400" text-anchor="start">Site 01</text>
+  <text x="252" y="324" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="500" text-anchor="start">Alert reviewed and closed</text>
+  <text x="511" y="324" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="500" text-anchor="start">Monitoring</text>
+  <rect x="638" y="308" width="76" height="21" rx="10.5" fill="#e8f3ed"/><text x="676" y="322" fill="#286b4c" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" text-anchor="middle">HANDLED</text>
+
+  <rect x="784" y="70" width="394" height="270" rx="8" fill="#ffffff" stroke="#cbd5df"/>
+  <text x="806" y="95" fill="#246b9a" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing=".7" text-anchor="start">PRIORITY NOTES</text>
+  <text x="806" y="121" fill="#172433" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="start">Keep the next action visible</text>
+  <rect x="802" y="137" width="358" height="104" rx="6" fill="#f8fafc" stroke="#cbd5df"/>
+  <rect x="802" y="137" width="4" height="104" rx="2" fill="#246b9a"/>
+  <rect x="818" y="149" width="112" height="21" rx="10.5" fill="#e8f2f9"/><text x="874" y="163" fill="#246b9a" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" text-anchor="middle">TIME-LIMITED</text>
+  <text x="818" y="184" fill="#172433" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="start">Site connectivity issue</text>
+  <text x="818" y="203" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400" text-anchor="start">Network Engineering is checking</text>
+  <text x="818" y="218" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="400" text-anchor="start">the connection.</text>
+  <text x="1142" y="164" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="700" letter-spacing=".7" text-anchor="end">CLIENT 02</text>
+  <text x="1142" y="178" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="700" letter-spacing=".7" text-anchor="end">SITE 04</text>
+  <text x="806" y="263" fill="#758697" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" letter-spacing=".7" text-anchor="start">CROSS-TEAM DEPENDENCY</text>
+  <rect x="802" y="274" width="154" height="42" rx="5" fill="#f2f5f8" stroke="#cbd5df"/>
+  <text x="879" y="291" fill="#246b9a" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" text-anchor="middle">NETWORK</text>
+  <text x="879" y="305" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="600" text-anchor="middle">ENGINEERING</text>
+  <path d="M963 295H988m-7 -6 7 6-7 6" fill="none" stroke="#758697" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="995" y="274" width="165" height="42" rx="5" fill="#f2f5f8" stroke="#cbd5df"/>
+  <text x="1077" y="291" fill="#246b9a" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="700" text-anchor="middle">DEVELOPMENT</text>
+  <text x="1077" y="305" fill="#526476" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="600" text-anchor="middle">FOLLOW-UP ON HOLD</text>
 </svg>
