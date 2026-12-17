@@ -2,40 +2,40 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/work-index-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/work-index-light.svg">
-    <img src="./assets/work-index-light.svg" alt="Minimal README file header" width="100%">
+    <img src="./assets/work-index-light.svg" alt="Shift handover feature case notes" width="100%">
   </picture>
 </p>
 
 ## Selected Work
 
-<details open>
-  <summary><strong>01 · Shift History &amp; Priority Notes</strong> — Feature case study</summary>
+### 01 · [Shift History &amp; Priority Notes](https://github.com/shaibal-barman/shift-history-priority-notes)
 
-Monitoring Operators could not easily review previous-shift activity alongside unresolved work and items needing attention. I defined the feature requirements and information structure, created the initial prototype, and worked with developers through UAT and launch. Developers built the production feature.
+**Feature case study · GuardVision**
+
+At GuardVision, Monitoring Operators could not easily review previous-shift activity alongside unresolved work and items needing attention. I defined the feature requirements and information structure, created the initial prototype, set the UAT focus, and worked with developers through launch. Developers implemented the production feature.
 
 [Case study](https://github.com/shaibal-barman/shift-history-priority-notes) · [Interactive prototype](https://github.com/shaibal-barman/shift-history-priority-notes/blob/main/prototype/index.html)
-</details>
 
-<details>
-  <summary><strong>02 · Product Requirements to Release</strong> — Requirements, prioritisation, and UAT</summary>
+### 02 · [Product Requirements to Release](https://github.com/shaibal-barman/product-requirements-and-release)
 
-I clarified expected behaviour, documented edge cases, helped prioritise issues, and checked fixes against the original customer scenario during UAT and retesting.
+**Requirements · Prioritisation · UAT**
+
+Examples of how I clarified expected system behaviour, documented edge cases, helped prioritise reported issues, and checked fixes against customer scenarios during UAT and retesting.
 
 [Repository](https://github.com/shaibal-barman/product-requirements-and-release) · [Requirement brief](https://github.com/shaibal-barman/product-requirements-and-release/blob/main/examples/requirement-brief.md) · [UAT and release review](https://github.com/shaibal-barman/product-requirements-and-release/blob/main/examples/uat-and-release-review.md)
-</details>
 
-<details>
-  <summary><strong>03 · Customer Feedback to Product Improvement</strong> — Customer problems and cross-functional work</summary>
+### 03 · [Customer Feedback to Product Improvement](https://github.com/shaibal-barman/customer-feedback-to-product-improvement)
 
-I identified whether recurring customer problems came from the product, service, process, setup, or communication, then worked with Product, Engineering, QA, and Operations on the appropriate response.
+**Customer issues · Service improvement · Cross-functional work**
+
+Recurring customer issues were not always product defects. I identified whether the problem came from product behaviour, setup, service, process, or communication, then worked with the responsible teams on the response.
 
 [Repository](https://github.com/shaibal-barman/customer-feedback-to-product-improvement) · [AI service-delivery example](https://github.com/shaibal-barman/customer-feedback-to-product-improvement/blob/main/examples/ai-surveillance-service-delivery-improvement.md)
-</details>
 
-<details>
-  <summary><strong>04 · Customer Lifecycle Management Framework</strong> — Account health, risk, and value</summary>
+### 04 · [Customer Lifecycle Management Framework](https://github.com/shaibal-barman/customer-lifecycle-management)
 
-I put together a practical framework for reviewing account health, spotting early risks, assigning next actions, and reviewing customer value through the lifecycle.
+**Account health · Early risk · Customer value**
+
+A practical framework I put together to review account context and health, spot early risks, assign follow-up actions, and check whether customers are receiving value.
 
 [Repository](https://github.com/shaibal-barman/customer-lifecycle-management) · [Early-risk review](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/early-risk-review-example.md) · [Feedback-to-action example](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/customer-feedback-to-action-example.md)
-</details>
