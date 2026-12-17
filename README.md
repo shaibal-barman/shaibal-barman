@@ -11,7 +11,7 @@
 <details open>
   <summary><strong>01 · Shift History &amp; Priority Notes</strong> — Feature case study</summary>
 
-Monitoring Operators could not easily see the previous shift's activity in priority order or which items still needed attention. I defined the feature requirements and information structure, created the initial prototype, and worked with developers through UAT and launch. Developers built the production feature.
+Monitoring Operators could not easily review previous-shift activity alongside unresolved work and items needing attention. I defined the feature requirements and information structure, created the initial prototype, and worked with developers through UAT and launch. Developers built the production feature.
 
 [Case study](https://github.com/shaibal-barman/shift-history-priority-notes) · [Interactive prototype](https://github.com/shaibal-barman/shift-history-priority-notes/blob/main/prototype/index.html)
 </details>
