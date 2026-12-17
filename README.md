@@ -1,4 +1,4 @@
-![Shift History and Priority Notes — sample handover interface](https://raw.githubusercontent.com/shaibal-barman/shaibal-barman/main/assets/work-index-light.svg)
+![Selected work overview: feature delivery, product requirements and UAT, service improvement, and customer lifecycle](https://raw.githubusercontent.com/shaibal-barman/shaibal-barman/main/assets/portfolio-overview.png)
 
 ## Selected Work
 
