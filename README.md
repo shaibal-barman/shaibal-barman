@@ -2,7 +2,7 @@
   <img src="./assets/profile-header.svg" alt="Minimal terminal-style profile header" width="100%">
 </p>
 
-My work has focused on understanding customer and operational problems, turning them into clear requirements, and working with product and engineering teams on practical improvements.
+I work with customer and operations teams to understand service problems, clarify what needs to change, and work with Product, Engineering, and QA through testing and release.
 
 ## Selected Work
 
