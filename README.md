@@ -37,3 +37,12 @@ Recurring customer issues were not always product defects. I identified whether 
 A framework I put together for evidence-based account health reviews, early-risk response, customer enablement, feedback follow-through, and value reviews.
 
 [Repository](https://github.com/shaibal-barman/customer-lifecycle-management) · [Early-risk review](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/early-risk-review-example.md) · [Feedback-to-action example](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/customer-feedback-to-action-example.md)
+
+### 05 · [Digital Projects: Solution Selection & Delivery](https://github.com/shaibal-barman/digital-projects-solution-selection-delivery)
+
+**Solution selection · Project delivery**
+
+Two examples from my digital project work: recommending an e-commerce platform that fit a startup's needs and budget, and delivering four client projects on schedule despite a late scope change.
+
+[Repository](https://github.com/shaibal-barman/digital-projects-solution-selection-delivery)
+
