@@ -2,7 +2,7 @@
   <img src="./assets/profile-header.svg?v=5" alt="Customer success: enterprise accounts, retention and escalations. Service operations: incident resolution, SOPs and team leadership. Product improvement: customer problems, requirements and UAT." width="100%">
 </p>
 
-I work with customer and operations teams to understand service problems, clarify what needs to change, and work with Product, Engineering, and QA through testing and release.
+I've owned the customer journey at every stage, using what I learned from customers to improve the products they use and the services they rely on.
 
 ## Selected Work
 
