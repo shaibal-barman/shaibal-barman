@@ -10,22 +10,30 @@ I work with customer and operations teams to understand service problems, clarif
 
 **Feature case study · GuardVision**
 
-A 24/7 operations problem: Monitoring Operators could not easily see priority-wise activity and recent history from the previous shift. I defined the problem, feature requirements and information structure, created the initial prototype, set the UAT focus, and followed the feature through launch. Developers implemented the production feature.
+Shift logs and handover records existed, but Monitoring Operators lacked a clear priority-wise view of previous-shift activity and recent history. I defined the feature requirements and information structure, created and demonstrated the initial prototype, set the UAT focus, and worked with developers through UAT and launch. Developers implemented the production feature.
 
 [Case study](https://github.com/shaibal-barman/shift-history-priority-notes) · [Interactive prototype](https://github.com/shaibal-barman/shift-history-priority-notes/blob/main/prototype/index.html)
 
-### 02 · [Customer Lifecycle Management Framework](https://github.com/shaibal-barman/customer-lifecycle-management)
+### 02 · [Product Requirements to Release](https://github.com/shaibal-barman/product-requirements-and-release)
+
+**Requirements · Prioritisation · UAT**
+
+Examples of how I clarified expected system behaviour, documented edge cases, helped prioritise reported issues, and checked fixes against customer scenarios during UAT and retesting.
+
+[Repository](https://github.com/shaibal-barman/product-requirements-and-release) · [Requirement brief](https://github.com/shaibal-barman/product-requirements-and-release/blob/main/examples/requirement-brief.md) · [UAT and release review](https://github.com/shaibal-barman/product-requirements-and-release/blob/main/examples/uat-and-release-review.md)
+
+### 03 · [Customer Feedback to Product Improvement](https://github.com/shaibal-barman/customer-feedback-to-product-improvement)
+
+**Customer issues · Service improvement · Cross-functional work**
+
+Recurring customer issues were not always product defects. I identified whether the problem came from product behaviour, setup, service, process, or communication, then worked with Product, Engineering, QA, and Operations on the appropriate response. One documented AI service-delivery case tracks an internal overall service/product-delivery KPI rising from roughly 40% to 90% over about six months—not a standalone detection-accuracy score.
+
+[Repository](https://github.com/shaibal-barman/customer-feedback-to-product-improvement) · [AI service-delivery example](https://github.com/shaibal-barman/customer-feedback-to-product-improvement/blob/main/examples/ai-surveillance-service-delivery-improvement.md)
+
+### 04 · [Customer Lifecycle Management Framework](https://github.com/shaibal-barman/customer-lifecycle-management)
 
 **Account health · Early risk · Customer value**
 
-A practical framework for reviewing customer context and health, prioritising emerging risks, supporting enablement, following up on feedback, and connecting customer activity to value and retention.
+A framework I put together for evidence-based account health reviews, early-risk response, customer enablement, feedback follow-through, and value reviews.
 
 [Repository](https://github.com/shaibal-barman/customer-lifecycle-management) · [Early-risk review](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/early-risk-review-example.md) · [Feedback-to-action example](https://github.com/shaibal-barman/customer-lifecycle-management/blob/main/examples/customer-feedback-to-action-example.md)
-
-### 03 · [Product Requirements to Release](https://github.com/shaibal-barman/product-requirements-and-release)
-
-**Problem analysis · Requirements · Prioritisation · UAT**
-
-Examples of how I separated expected from observed system behaviour, clarified requirements and edge cases, helped prioritise reported issues, and checked fixes against customer scenarios during UAT and retesting.
-
-[Repository](https://github.com/shaibal-barman/product-requirements-and-release) · [Requirement brief](https://github.com/shaibal-barman/product-requirements-and-release/blob/main/examples/requirement-brief.md) · [UAT and release review](https://github.com/shaibal-barman/product-requirements-and-release/blob/main/examples/uat-and-release-review.md)
