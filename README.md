@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-header.svg?v=3" alt="Customer Success: enterprise accounts, retention and escalations; Product and Service Improvement: customer problems, requirements, UAT and release" width="100%">
+  <img src="./assets/profile-header.svg?v=4" alt="Customer success: enterprise accounts, retention and escalations. Service operations: incident resolution, SOPs and team leadership. Product improvement: customer problems, requirements and UAT." width="100%">
 </p>
 
 I work with customer and operations teams to understand service problems, clarify what needs to change, and work with Product, Engineering, and QA through testing and release.
